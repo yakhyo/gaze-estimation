@@ -35,7 +35,7 @@ def parse_args():
     parser.add_argument(
         "--source",
         type=str,
-        default="assets/in_video.mp4",
+        default="assets/inputs/in_video.mp4",
         help="Path to source video file or camera index",
     )
     parser.add_argument("--output", type=str, default="output.mp4", help="Path to save output file")

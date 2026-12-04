@@ -23,7 +23,7 @@
 
 <!-- <video controls autoplay loop src="https://github.com/user-attachments/assets/a3af56a9-25af-4827-b716-27f610def59a" muted="false" width="100%"></video> -->
 <div align="center">
- <img src="assets/out_gif.gif" width="100%">
+ <img src="assets/results/out_video.avif" width="100%" alt="Gaze direction arrows on the faces of a teacher and students in a classroom">
  <p>
  Video by Yan Krukau: https://www.pexels.com/video/male-teacher-with-his-students-8617126/
  </p>
